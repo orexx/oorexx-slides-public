@@ -1,5 +1,8 @@
-# aj2026w (WU)
+# aj2026w (WU – Wirtschaftsuniversität Wien)
 
-Public decks (PDF, WU layout) and installation packages for this course.
+Public slide decks (PDF, WU layout) and installation packages for this course.
 
-To be filled.
+- Decks: to be filled.
+- Installation packages: see [`installers/`](installers/).
+
+[Back to the overview](../README.md) · License: [CC BY 4.0](../LICENSE)
