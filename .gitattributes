@@ -1,0 +1,9 @@
+# GitHub language statistics (Linguist): ooRexx files count as REXX
+*.rex   linguist-language=REXX
+*.rexx  linguist-language=REXX
+*.cls   linguist-language=REXX
+*.rxj   linguist-language=REXX
+*.rxo   linguist-language=REXX
+
+*.pdf binary
+*.zip binary
